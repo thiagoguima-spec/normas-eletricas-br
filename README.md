@@ -27,3 +27,7 @@ Depois, pergunte algo como: "Qual cabo preciso para uma bomba de 5 cv a 180 m do
 - [Resolução CFT 74/2019](https://www.normasbrasil.com.br/norma/resolucao-74-2019_379623.html)
 - [NBR 5419:2026, O Setor Elétrico](https://www.osetoreletrico.com.br/a-nova-nbr-5419-chegou/)
 - [Revisão da NBR 5410, O Setor Elétrico](https://www.osetoreletrico.com.br/revisao-da-nbr-5410-avanca-com-ajustes-tecnicos-e-devera-passar-por-segunda-consulta-publica/)
+
+## Licença
+
+[MIT](LICENSE).
